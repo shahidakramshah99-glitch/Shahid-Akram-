@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Website</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script type="text/javascript"
+        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+    </script>
+    <script type="text/javascript">
+    (function(){
+      emailjs.init({
+        publicKey: "8VqbHX8JBNZUddvEE",
+      });
+    })();
+    </script>
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header class="main-header">
+        <div class="logo">ShahidDev</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#order">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <button class="mobile-menu-btn">
+            <i class="fas fa-bars"></i>
+        </button>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="typewriter-container">
+                    <h1 class="hero-title">Hi, I'm "SHAHID AKRAM" a </h1>
+                    <div id="typewriter" class="typewriter-text"></div>
+                    <span class="typewriter-cursor"></span>
+                </div>
+                <p class="hero-text">I design and develop modern, responsive websites with a focus on clean code, interactive UI, and seamless user experiences. Skilled in HTML, CSS, JavaScript, and modern frameworks, I aim to transform ideas into functional and visually appealing digital solutions</p>
+                <a href="/CV_Shahid_Akram.pdf" download class="cta-button">Download CV<i class="fas fa-arrow-right"></i></a>
+            </div>
+            
+            <div class="hero-image">
+                <div class="image-container">
+                    <img src="profile image.jpg" alt="Professional Portrait" class="profile-image">
+                    <div class="animated-border"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <!-- Background Elements -->
+            <div class="bg-blob blob-1"></div>
+            <div class="bg-blob blob-2"></div>
+            
+            <div class="section-intro">
+                <h2 class="section-title">My Journey in Design & Technology</h2>
+                <p class="section-description">My professional journey reflects continuous learning, dedication, and a strong passion for building meaningful digital experiences.
+I began my path with a deep curiosity for technology, which naturally guided me toward Computer Science — the field that shaped my analytical thinking, creativity, and technical foundation</p>
+            </div>
+            
+            <div class="cards-grid">
+                <!-- Card 1 -->
+                <div class="card" data-delay="0">
+                    <div class="card-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3 class="card-title">Education</h3>
+                    <p class="card-text">Built a strong foundation in Computer Science, focusing on programming fundamentals, problem-solving, and modern development concepts.</p>
+                </div>
+                
+                <!-- Card 2 -->
+                <div class="card" data-delay="100">
+                    <div class="card-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3 class="card-title">Start of My Journey</h3>
+                    <p class="card-text">Began my development path by working on real projects, learning how to structure applications and write clean, efficient code.</p>
+                </div>
+                
+                <!-- Card 3 -->
+                <div class="card" data-delay="200">
+                    <div class="card-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3 class="card-title">UI/UX Exploration</h3>
+                    <p class="card-text">Developed interest in user-centered design, learning how to create interfaces that feel modern, intuitive, and visually balanced.</p>
+                </div>
+                
+                <!-- Card 4 -->
+                <div class="card" data-delay="300">
+                    <div class="card-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3 class="card-title">First Developer Experience</h3>
+                    <p class="card-text">Joined the professional field with a focus on building responsive interfaces and delivering reliable, scalable digital solutions.</p>
+                </div>
+                
+                <!-- Card 5 -->
+                <div class="card" data-delay="400">
+                    <div class="card-icon">
+                        <i class="fas fa-medal"></i>
+                    </div>
+                    <h3 class="card-title">Skill Enhancement</h3>
+                    <p class="card-text">Expanded expertise in modern frameworks, performance optimization, and industry-standard coding practices to deliver high-quality work.</p>
+                </div>
+                
+                <!-- Card 6 -->
+                <div class="card" data-delay="500">
+                    <div class="card-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3 class="card-title">My Mission</h3>
+                    <p class="card-text">Currently focusing on creating fast, user-friendly, and visually polished web experiences that offer both functionality and design excellence.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <!-- Education Section -->
+    <section id="education" class="about-section">
+        <div class="container">
+            <div class="section-intro">
+                <h2 class="section-title">My Educational Journey</h2>
+                <p class="section-description">From foundational learning to specialized expertise, my academic path has been a continuous journey of growth, discovery, and achievement. Each milestone represents not just knowledge gained, but perspectives broadened and passions ignited.</p>
+            </div>
+            
+            <div class="cards-grid">
+                <!-- Card 1 -->
+                <div class="card" data-delay="0">
+                    <div class="card-icon">
+                        <i class="fas fa-school"></i>
+                    </div>
+                    <h3 class="card-title">Matriculation</h3>
+                    <div class="institution">Govt. Modal High School Jahanian</div>
+                    <p class="card-text">Successfully completed matriculation with strong fundamentals in biology and science, laying the groundwork for advanced studies in law and technology.</p>
+                    <span class="year">2022-2023</span>
+                </div>
+                
+                <!-- Card 2 -->
+                <div class="card" data-delay="100">
+                    <div class="card-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3 class="card-title">Intermediate</h3>
+                    <div class="institution">Comprihensive Science Inter College, Jahanian</div>
+                    <p class="card-text">Completed intermediate studies with focus on biology and pre-law subjects while maintaining high academic standards and developing analytical skills crucial for legal studies.</p>
+                    <span class="year">2024-2025</span>
+                </div>
+                
+                <!-- Card 3 -->
+                <div class="card" data-delay="200">
+                    <div class="card-icon">
+                        <i class="fas fa-university"></i>
+                    </div>
+                    <h3 class="card-title">Bachelor's Degree</h3>
+                    <div class="institution">Times University, Multan</div>
+                    <p class="card-text">Pursuing LLB degree with a focus on criminal and constitutional law, aiming to develop comprehensive legal knowledge and practical skills for future legal practice.</p>
+                    <span class="year">2025-going on</span>
+                </div>
+                
+                <!-- Card 4 -->
+                <div class="card" data-delay="300">
+                    <div class="card-icon">
+                        <i class="fas fa-scroll"></i>
+                    </div>
+                    <h3 class="card-title">Master's Degree</h3>
+                    <div class="institution">Wishing to join a best University</div>
+                    <p class="card-text">Aspiring to advance legal expertise at a globally recognized university with a focus on international and comparative law, enhancing professional and academic credential </p>
+                    <span class="year">Future Plane</span>
+                </div>
+                
+                <!-- Card 5 -->
+                <div class="card" data-delay="400">
+                    <div class="card-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3 class="card-title">Professional Certification</h3>
+                    <div class="institution">Coursera / Stanford Online</div>
+                    <p class="card-text">Acquired professional certifications to enhance practical web development skills, covering modern technologies and frameworks for building responsive and interactive websites.</p>
+                    <span class="year">2024</span>
+                </div>
+                
+                <!-- Card 6 -->
+                <div class="card" data-delay="500">
+                    <div class="card-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3 class="card-title">Specialized Training</h3>
+                    <div class="institution">Udemy / edX</div>
+                    <p class="card-text">Completed advanced training in Frontend development and deep learning and AI usage in tech and web developement.</p>
+                    <span class="year">2024</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section">
+        <div class="container">
+            <div class="section-intro">
+                <h2 class="section-title">My Web Development Skills</h2>
+                <p class="section-description">From front-end design to back-end architecture, I've honed my skills across the full web development stack. Each technology represents not just technical proficiency, but creative problem-solving and a passion for building exceptional digital experiences.</p>
+            </div>
+            
+            <div class="skills-grid">
+                <!-- HTML Card -->
+                <div class="skill-card html" data-delay="0" data-progress="95">
+                    <div class="skill-icon">
+                        <i class="fab fa-html5"></i>
+                    </div>
+                    <h3 class="card-title">HTML5</h3>
+                    <p class="card-text">Semantic markup, accessibility, and modern web structure</p>
+                    <div class="progress-ring">
+                        <div class="progress-bg">
+                            <div class="progress-fill"></div>
+                        </div>
+                        <div class="progress-text">95%</div>
+                    </div>
+                    <span class="proficiency">Expert</span>
+                </div>
+                
+                <!-- CSS Card -->
+                <div class="skill-card css" data-delay="100" data-progress="90">
+                    <div class="skill-icon">
+                        <i class="fab fa-css3-alt"></i>
+                    </div>
+                    <h3 class="card-title">CSS3</h3>
+                    <p class="card-text">Responsive design, animations, flexbox, grid, and modern layouts</p>
+                    <div class="progress-ring">
+                        <div class="progress-bg">
+                            <div class="progress-fill"></div>
+                        </div>
+                        <div class="progress-text">90%</div>
+                    </div>
+                    <span class="proficiency">Advanced</span>
+                </div>
+                
+                <!-- JavaScript Card -->
+                <div class="skill-card js" data-delay="200" data-progress="85">
+                    <div class="skill-icon">
+                        <i class="fab fa-js"></i>
+                    </div>
+                    <h3 class="card-title">JavaScript</h3>
+                    <p class="card-text">ES6+, DOM manipulation, async programming, and modern JS patterns</p>
+                    <div class="progress-ring">
+                        <div class="progress-bg">
+                            <div class="progress-fill"></div>
+                        </div>
+                        <div class="progress-text">85%</div>
+                    </div>
+                    <span class="proficiency">Advanced</span>
+                </div>
+                
+                <!-- React Card -->
+                <div class="skill-card react" data-delay="300" data-progress="80">
+                    <div class="skill-icon">
+                        <i class="fab fa-react"></i>
+                    </div>
+                    <h3 class="card-title">React</h3>
+                    <p class="card-text">Component architecture, hooks, state management, and React ecosystem</p>
+                    <div class="progress-ring">
+                        <div class="progress-bg">
+                            <div class="progress-fill"></div>
+                        </div>
+                        <div class="progress-text">80%</div>
+                    </div>
+                    <span class="proficiency">Proficient</span>
+                </div>
+                
+                <!-- Node.js Card -->
+                <div class="skill-card node" data-delay="400" data-progress="75">
+                    <div class="skill-icon">
+                        <i class="fab fa-node-js"></i>
+                    </div>
+                    <h3 class="card-title">Node.js</h3>
+                    <p class="card-text">Server-side development, REST APIs, Express, and backend architecture</p>
+                    <div class="progress-ring">
+                        <div class="progress-bg">
+                            <div class="progress-fill"></div>
+                        </div>
+                        <div class="progress-text">75%</div>
+                    </div>
+                    <span class="proficiency">Proficient</span>
+                </div>
+                
+                <!-- Python Card -->
+                <div class="skill-card python" data-delay="500" data-progress="70">
+                    <div class="skill-icon">
+                        <i class="fab fa-python"></i>
+                    </div>
+                    <h3 class="card-title">Python</h3>
+                    <p class="card-text">Backend development, data processing, and automation scripting</p>
+                    <div class="progress-ring">
+                        <div class="progress-bg">
+                            <div class="progress-fill"></div>
+                        </div>
+                        <div class="progress-text">70%</div>
+                    </div>
+                    <span class="proficiency">Intermediate</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Section -->
+    <section id="order" class="order-section">
+        <div class="container">
+            <div class="section-intro">
+                <h2 class="section-title">Choose Your Plan</h2>
+                <p class="section-description">Select the perfect package for your needs. All plans include our premium features with dedicated support.</p>
+            </div>
+            
+            <!-- Carousel Container -->
+            <div class="carousel-container">
+                <div class="carousel-track" id="carouselTrack">
+                    <!-- Pricing Card 1 -->
+                    <div class="pricing-card active" data-plan="Basic">
+                        <div class="card-badge">Popular</div>
+                        <div class="card-header">
+                            <h3 class="card-title">Basic</h3>
+                            <div class="card-price">$80</div>
+                            <div class="card-period">For small start up</div>
+                        </div>
+                        <ul class="card-features">
+                            <li><i class="fas fa-check"></i>Ststic & responsive design</li>
+                            <li><i class="fas fa-check"></i>1 page</li>
+                            <li><i class="fas fa-check"></i>1 Revision</li>
+                            <li><i class="fas fa-check"></i> Hostiong & Domain</li>
+                        </ul>
+                        <button class="order-btn" data-plan="Basic">Order Now</button>
+                    </div>
+                    
+                    <!-- Pricing Card 2 -->
+                    <div class="pricing-card" data-plan="Professional">
+                        <div class="card-header">
+                            <h3 class="card-title">Standered</h3>
+                            <div class="card-price">$180</div>
+                            <div class="card-period">Professional plane</div>
+                        </div>
+                        <ul class="card-features">
+                            <li><i class="fas fa-check"></i>2-4 pages</li>
+                            <li><i class="fas fa-check"></i>3 revisions</li>
+                            <li><i class="fas fa-check"></i>hosting & Domain</li>
+                            <li><i class="fas fa-check"></i> Advanced Features</li>
+                        </ul>
+                        <button class="order-btn" data-plan="Professional">Order Now</button>
+                    </div>
+                    
+                    <!-- Pricing Card 3 -->
+                    <div class="pricing-card" data-plan="Business">
+                        <div class="card-badge">Best Value</div>
+                        <div class="card-header">
+                            <h3 class="card-title">Premium</h3>
+                            <div class="card-price">$350</div>
+                            <div class="card-period">Business Plane</div>
+                        </div>
+                        <ul class="card-features">
+                            <li><i class="fas fa-check"></i>4-7 Pages</li>
+                            <li><i class="fas fa-check"></i>5 Revisions</li>
+                            <li><i class="fas fa-check"></i>Hosting & Domain</li>
+                            <li><i class="fas fa-check"></i>Ecommerce</li>
+                        </ul>
+                        <button class="order-btn" data-plan="Business">Order Now</button>
+                    </div>
+                    
+                    <!-- Pricing Card 4 -->
+                    <div class="pricing-card" data-plan="Enterprise">
+                        <div class="card-header">
+                            <h3 class="card-title">Wordpress</h3>
+                            <div class="card-price">$Custom</div>
+                            <div class="card-period">Budget Friendly</div>
+                        </div>
+                        <ul class="card-features">
+                            <li><i class="fas fa-check"></i>Custom Page<li>
+                            <li><i class="fas fa-check"></i>Custom design</li>
+                            <li><i class="fas fa-check"></i>Custom revisions</li>
+                            <li><i class="fas fa-check"></i>Hosting & Domain/li>
+                        </ul>
+                        <button class="order-btn" data-plan="Enterprise">Order Now</button>
+                    </div>
+                    
+                    <!-- Pricing Card 5 -->
+                    <div class="pricing-card" data-plan="Custom">
+                        <div class="card-header">
+                            <h3 class="card-title">Custom offer</h3>
+                            <div class="card-price">Custom</div>
+                            <div class="card-period">tailored to you</div>
+                        </div>
+                        <ul class="card-features">
+                            <li><i class="fas fa-check"></i> Scalable Storage</li>
+                            <li><i class="fas fa-check"></i> White-glove Service</li>
+                            <li><i class="fas fa-check"></i> Custom Integrations</li>
+                            <li><i class="fas fa-check"></i> Personal Training</li>
+                        </ul>
+                        <button class="order-btn" data-plan="Custom">Order Now</button>
+                    </div>
+                </div>
+                
+                <!-- Carousel Navigation -->
+                <div class="carousel-nav">
+                    <button class="carousel-btn" id="prevBtn">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <button class="carousel-btn" id="nextBtn">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="section-intro">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-description">Have a project in mind or want to discuss potential collaboration? Feel free to reach out - I'd love to hear from you!</p>
+            </div>
+            
+            <form class="contact-form" id="contactForm" action="">
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="fullName">Full Name *</label>
+                        <div class="input-with-icon">
+                            <input type="text" id="fullName" class="form-control" placeholder="Enter your full name" required>
+                            <i class="fas fa-user"></i>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <div class="input-with-icon">
+                            <input type="email" id="email" class="form-control" placeholder="Enter your email" required>
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <div class="input-with-icon">
+                            <input type="tel" id="phone" class="form-control" placeholder="Enter your phone number">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="subject">Subject *</label>
+                        <div class="input-with-icon">
+                            <input type="text" id="subject" class="form-control" placeholder="What is this regarding?" required>
+                            <i class="fas fa-tag"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="form-group full-width">
+                    <label for="message">Message *</label>
+                    <div class="input-with-icon">
+                        <textarea id="message" class="form-control" placeholder="Tell me about your project or inquiry..." required></textarea>
+                        <i class="fas fa-comment"></i>
+                    </div>
+                </div>
+                
+                <div id="formMessage" class="form-message" style="display: none;"></div>
+                
+                <button type="submit" class="submit-btn" id="submitBtn" >
+                    <span id="submitText" onclick="sendEmail()">Send Message</span>
+                    <span id="submitSpinner" style="display: none;">
+                        <i class="fas fa-spinner fa-spin"></i> Sending...
+                    </span>
+                </button>
+            </form>
+            
+            <!-- Social Media Links -->
+            <div class="social-links">
+                <a href="#" class="social-icon" aria-label="LinkedIn">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a href="#" class="social-icon" aria-label="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="#" class="social-icon" aria-label="Twitter">
+                    <i class="fab fa-twitter"></i>
+                </a>
+                <a href="#" class="social-icon" aria-label="Instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <!-- Background Elements -->
+        <div class="footer-bg">
+            <div class="footer-wave"></div>
+            <div class="footer-blob blob-1"></div>
+            <div class="footer-blob blob-2"></div>
+        </div>
+        
+        <!-- Footer Content -->
+        <div class="footer-content">
+            <!-- About Column -->
+            <div class="footer-column">
+                <h3 class="footer-heading">About me</h3>
+                <p class="about-text">
+                    I am a web developer and designer, creating modern, responsive, and user-friendly websites with clean design and functional code
+                </p>
+            </div>
+            
+            <!-- Quick Links -->
+            <div class="footer-column">
+                <h3 class="footer-heading">Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            
+            <!-- Contact Info -->
+            <div class="footer-column">
+                <h3 class="footer-heading">Contact Info</h3>
+                <ul class="contact-info">
+                    <li>
+                        <i class="fas fa-envelope"></i>
+                        <span>shahidakramshah99@gmail.com</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-phone"></i>
+                        <span>+923298937095</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>4 km West of Tibba Sultan Pur,
+Chowk Maitla, [Mailsi], Pakistan</span>
+                    </li>
+                </ul>
+            </div>
+            
+            <!-- Social Media -->
+            <div class="footer-column">
+                <h3 class="footer-heading">Follow Us</h3>
+                <div class="footer-social-icons">
+                    <a href="#" class="footer-social-icon" aria-label="Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="#" class="footer-social-icon" aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="#" class="footer-social-icon" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="#" class="footer-social-icon" aria-label="Twitter">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="#" class="footer-social-icon" aria-label="TikTok">
+                        <i class="fab fa-tiktok"></i>
+                    </a>
+                    <a href="#" class="footer-social-icon" aria-label="YouTube">
+                        <i class="fab fa-youtube"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Bottom Bar -->
+        <div class="footer-bottom">
+            <div class="copyright">
+                &copy; <span id="currentYear"></span> 
+                <a href="#">ShahidDev</a>. All rights reserved.
+            </div>
+            <button class="scroll-to-top" id="scrollToTop" aria-label="Scroll to top">
+                <i class="fas fa-chevron-up"></i>
+            </button>
+        </div>
+    </footer>
+
+    <!-- Order Modal -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="order-modal">
+            <button class="close-modal" id="closeModal">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-header">
+                <h2 class="modal-title">Place Your Order</h2>
+                <p class="section-description">Fill out the form below and we'll get back to you shortly</p>
+            </div>
+            <form id="orderForm">
+                <div class="form-group">
+                    <label for="clientName">Full Name *</label>
+                    <input type="text" id="clientName" class="form-control" placeholder="Enter your full name" required>
+                </div>
+                <div class="form-group">
+                    <label for="clientEmail">Email Address *</label>
+                    <input type="email" id="clientEmail" class="form-control" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label for="clientPhone">Phone Number *</label>
+                    <input type="tel" id="clientPhone" class="form-control" placeholder="Enter your phone number" required>
+                </div>
+                <div class="form-group">
+                    <label for="orderName">Selected Plan</label>
+                    <input type="text" id="orderName" class="form-control" readonly>
+                </div>
+                <div class="form-group">
+                    <label for="additionalMessage">Additional Message</label>
+                    <textarea id="additionalMessage" class="form-control" placeholder="Any special requirements or questions..."></textarea>
+                </div>
+                <div id="orderFormMessage" class="form-message" style="display: none;"></div>
+                <button type="submit" class="submit-btn" id="orderSubmitBtn">
+                    <span id="orderSubmitText" onclick="sendEmail()">Submit Order</span>
+                    <span id="orderSubmitSpinner" style="display: none;">
+                        <i class="fas fa-spinner fa-spin"></i> Sending...
+                    </span>
+                </button>
+            </form>
+        </div>
+    </div>
+
+   <script src="server.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
